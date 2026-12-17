@@ -1,0 +1,108 @@
+import{A as e,D as t,F as n,H as r,K as i,P as a,Q as o,R as s,T as c,W as l,at as u,b as d,c as f,f as p,g as m,h,k as g,o as _,ot as v,p as y,s as b,v as x,x as S}from"./GLTFLoader-CGaqObjy.js";var C={"~":-10,"-":-1.8,s:-10,j:-1.8,b:1.1,g:8,r:8,h:23,S:23};function w(e,t,n){let r=e*374761393+t*668265263+n*982451653|0;return r=Math.imul(r^r>>>13,0x4bf19f61),((r^r>>>16)>>>0)/0xffffffff}function T(e,t,n){let r=Math.floor(e),i=Math.floor(t),a=e-r,o=t-i,s=a*a*(3-2*a),c=o*o*(3-2*o),l=w(r,i,n),u=w(r+1,i,n),d=w(r,i+1,n),f=w(r+1,i+1,n);return l+(u-l)*s+(d-l)*c+(l-u-d+f)*s*c}function E(e,t,n=1,r=4){let i=0,a=.5,o=1,s=0;for(let c=0;c<r;c++)i+=a*T(e*o,t*o,n+c*17),s+=a,a*=.5,o*=2;return i/s}var D=e=>e===`~`||e===`-`||e===`s`||e===`j`;function O(e){let{width:t,height:n,tiles:r}=e,i=new Float32Array(t*n),a=(e,i)=>r[Math.max(0,Math.min(n-1,i))][Math.max(0,Math.min(t-1,e))];for(let e=0;e<n;e++)for(let n=0;n<t;n++){let r=a(n,e);i[e*t+n]=r in C?C[r]:C.g}for(let e=0;e<3;e++)for(let r=0;r<n;r++)for(let o=0;o<t;o++){if(a(o,r)!==`C`)continue;let s=e===0?-99:i[r*t+o];for(let c=-1;c<=1;c++)for(let l=-1;l<=1;l++){let u=a(o+l,r+c);u===`C`&&e===0||D(u)&&u!==`s`||(s=Math.max(s,i[Math.max(0,Math.min(n-1,r+c))*t+Math.max(0,Math.min(t-1,o+l))]))}i[r*t+o]=s<-50?C.g:s}for(let e=0;e<n;e++)for(let n=0;n<t;n++)a(n,e)===`p`&&(i[e*t+n]=C.g);for(let e=0;e<80;e++)for(let e=0;e<n;e++)for(let r=0;r<t;r++){if(a(r,e)!==`p`)continue;let o=0,s=0;for(let[c,l]of[[1,0],[-1,0],[0,1],[0,-1]])a(r+c,e+l)!==`C`&&(o+=i[Math.max(0,Math.min(n-1,e+l))*t+Math.max(0,Math.min(t-1,r+c))],s++);s&&(i[e*t+r]=o/s)}return i}function k(e,t,n,r,i=2){let a=e.slice(),o=new Float32Array(a.length);for(let e=0;e<i;e++){for(let e=0;e<n;e++)for(let n=0;n<t;n++){let i=0,s=0;for(let o=-r;o<=r;o++){let r=Math.max(0,Math.min(t-1,n+o));i+=a[e*t+r],s++}o[e*t+n]=i/s}for(let e=0;e<n;e++)for(let i=0;i<t;i++){let s=0,c=0;for(let a=-r;a<=r;a++){let r=Math.max(0,Math.min(n-1,e+a));s+=o[r*t+i],c++}a[e*t+i]=s/c}}return a}function A(e,t=8,n={}){let{width:r,height:i,tiles:a}=e,o=n.cellSize??e.cell_size_m,s=n.seed??7,c=r*t+1,l=i*t+1,u=o/t,d=O(e),f=c*l,p=new Float32Array(r*i);for(let e=0;e<i;e++)for(let t=0;t<r;t++){let n=0;for(let o=-3;o<=3&&!n;o++)for(let s=-3;s<=3;s++)if(D(a[Math.max(0,Math.min(i-1,e+o))][Math.max(0,Math.min(r-1,t+s))])){n=1;break}let o=a[e][t];p[e*r+t]=o===`S`||o===`p`?0:n}let m=k(p,r,i,1,2),h=(e,t)=>{let n=Math.max(0,Math.min(r-1,Math.floor(e))),a=Math.max(0,Math.min(i-1,Math.floor(t)));return m[a*r+n]},g=new Float32Array(f),_=new Float32Array(f),v=new Float32Array(f),y=new Float32Array(f),b=new Float32Array(f),x=new Float32Array(f),S=new Uint8Array(f);for(let e=0;e<l;e++)for(let n=0;n<c;n++){let o=e*c+n,l=n/t,u=e/t,f=h(l,u)*7,p=l+(E(l*.35,u*.35,s)-.5)*1.3+(E(l*1.4,u*1.4,s+31)-.5)*.7+(E(l*.13,u*.13,s+41)-.5)*f,m=u+(E(l*.35+40,u*.35+40,s+3)-.5)*1.3+(E(l*1.4+9,u*1.4+9,s+33)-.5)*.7+(E(l*.13+70,u*.13+70,s+43)-.5)*f,C=Math.max(0,Math.min(r-1,Math.floor(p))),w=Math.max(0,Math.min(i-1,Math.floor(m))),T=a[w][C];g[o]=d[w*r+C],_[o]=+(T===`C`||T===`s`),v[o]=T===`b`||D(T)?1:0,y[o]=+(T===`p`),b[o]=+(T===`S`),x[o]=+(T===`s`),S[o]=+!D(T)}let C=k(g,c,l,Math.round(t*.9),3),w=k(g,c,l,1,1),T=k(_,c,l,Math.round(t*.75),2),A=k(v,c,l,Math.round(t*.4),2),j=k(y,c,l,Math.round(t*.7),2),M=k(b,c,l,Math.round(t*.5),2),N=k(x,c,l,2,1),P=new Float32Array(f),F=new Float32Array(f*4);for(let e=0;e<l;e++)for(let n=0;n<c;n++){let r=e*c+n,i=n/t,a=e/t,o=.35+.65*E(i*.3,a*.3,s+21),l=Math.min(1,T[r]*1.6)*o,d=C[r]*(1-l)+w[r]*l,f=n*u,p=e*u;if(l>.02){let e=5+E(i*.5,a*.5,s+23)*3,t=d/e,n=Math.floor(t),r=t-n,o=(n+r*r*r*(r*(r*6-15)+10))*e;d+=(o-d)*.55*l}d>.5&&(d+=(E(i*.25,a*.25,s+9)-.5)*4);let m=1-Math.abs(2*E(f*.12,p*.12,s+11)-1);d+=Math.min(1,T[r]*1.6)*(m-.5)*5,d+=Math.min(1,T[r]*1.6)*(E(f*.4,p*.4,s+12)-.5)*2,d<-.5&&(d+=(E(f*.04,p*.04,s+13)-.5)*2.5),d+=N[r]*(24+E(f*.1,p*.1,s)*10),P[r]=d,F[r*4]=A[r],F[r*4+1]=j[r],F[r*4+2]=M[r],F[r*4+3]=T[r]}let I=new Float32Array(f);for(let e=0;e<f;e++)I[e]=P[e]>0?0:1e9;let L=u,R=u*Math.SQRT2;for(let e=0;e<l;e++)for(let t=0;t<c;t++){let n=e*c+t;t>0&&(I[n]=Math.min(I[n],I[n-1]+L)),e>0&&(I[n]=Math.min(I[n],I[n-c]+L)),t>0&&e>0&&(I[n]=Math.min(I[n],I[n-c-1]+R)),t<c-1&&e>0&&(I[n]=Math.min(I[n],I[n-c+1]+R))}for(let e=l-1;e>=0;e--)for(let t=c-1;t>=0;t--){let n=e*c+t;t<c-1&&(I[n]=Math.min(I[n],I[n+1]+L)),e<l-1&&(I[n]=Math.min(I[n],I[n+c]+L)),t<c-1&&e<l-1&&(I[n]=Math.min(I[n],I[n+c+1]+R)),t>0&&e<l-1&&(I[n]=Math.min(I[n],I[n+c-1]+R))}return{sub:t,nx:c,nz:l,step:u,sizeX:r*o,sizeZ:i*o,heights:P,splat:F,shoreDist:I}}function j(e,t,n){let r=Math.max(0,Math.min(e.nx-1.001,t/e.step)),i=Math.max(0,Math.min(e.nz-1.001,n/e.step)),a=Math.floor(r),o=Math.floor(i),s=r-a,c=i-o,l=e.heights,u=e.nx,d=l[o*u+a],f=l[o*u+a+1],p=l[(o+1)*u+a],m=l[(o+1)*u+a+1];return(d*(1-s)+f*s)*(1-c)+(p*(1-s)+m*s)*c}function M(e,r,i,o,u){let m=e.cell_size_m,b=(t,n)=>e.tiles[Math.floor(n/m)]?.[Math.floor(t/m)]??`~`,C=(e,t)=>j(r,e,t),w=(e,t)=>{let n=Math.round(t/r.step)*r.nx+Math.round(e/r.step);return r.splat[n*4+3]??0},T=(e,t)=>r.splat[(Math.round(t/r.step)*r.nx+Math.round(e/r.step))*4]??0,D=(e,t)=>Math.max(Math.abs(C(e+1,t)-C(e-1,t)),Math.abs(C(e,t+1)-C(e,t-1)))/2,O=new c;o.add(O);let k=[];for(let t=0;t<e.height;t++)for(let n=0;n<e.width;n++){if(e.tiles[t][n]!==`r`)continue;let r=2+Math.floor(u()*2);for(let e=0;e<r;e++){let e=n*m+.5+u()*3,r=t*m+.5+u()*3;k.push(i(`sea_rock`,{size:2+u()*3},e,C(e,r)-.3,r,u()*6.28,O))}}for(let e=0,t=0;e<2e4&&t<130;e++){let e=4+u()*(r.sizeX-8),n=4+u()*(r.sizeZ-8),a=C(e,n);a>-.2||a<-6||w(e,n)<.12&&u()>.04||(t++,k.push(i(`sea_rock`,{size:1.5+u()*4.5},e,a-.6,n,u()*6.28,O)))}let A=(e,t)=>{for(let n=0,i=0;n<4e3&&i<e;n++){let e=u()*r.sizeX,n=u()*r.sizeZ,a=C(e,n);T(e,n)<.6||a<.3||a>2.4||D(e,n)>.4||(i++,t(e,n))}};A(12,(e,t)=>k.push(i(`driftwood`,{size:2.5+u()*1.5,by:`length`},e,C(e,t)-.1,t,u()*6.28,O))),A(3,(e,t)=>k.push(i(`wreck_debris`,{size:5,by:`length`},e,C(e,t)-.2,t,u()*6.28,O))),A(10,(e,t)=>k.push(i(`sea_rock`,{size:.8+u()},e,C(e,t)-.2,t,u()*6.28,O)));let M=new s({color:8018490,roughness:.9}),N=new s({color:5126694,roughness:1}),P=[];if(e.tiles.forEach((e,t)=>[...e].forEach((e,n)=>e===`j`&&P.push([n,t]))),P.length){let e=P.map(e=>e[0]),t=P.map(e=>e[1]),r=(Math.min(...e)+.5)*m,i=Math.min(...t)*m-3,a=(Math.max(...t)+1)*m-.5;for(;i>0&&C(r,i)<1.05;)i-=.5;for(let e=i;e<=a;e+=.55){let t=new n(new _(2.6,.14,.48),M);t.position.set(r+(u()-.5)*.12,1.3,e),t.rotation.y=(u()-.5)*.05,t.castShadow=t.receiveShadow=!0,O.add(t)}for(let e=i+.4;e<=a;e+=2.6)for(let t of[-1.2,1.2]){let i=C(r+t,e)-.5,a=1.8-i;if(a<.8)continue;let o=new n(new h(.16,.18,a,6),N);o.position.set(r+t,i+a/2,e),o.castShadow=!0,O.add(o)}}let F=new t(1,0),I=new s({roughness:1,flatShading:!0}),L=new y(.35,.9,5),R=new x(.5,0),z=new s({color:9146252,roughness:1}),B=[],V=[],H=[],U=[],W=[],G=[],K=new a,q=new l,J=new d,Y=e.castle_site;for(let e=0;e<6e4;e++){let e=u()*r.sizeX,t=u()*r.sizeZ,n=b(e,t);if(!`ghC`.includes(n))continue;let i=C(e,t);if(i<2||D(e,t)>.55||Y&&e>Y.x*m-2&&e<(Y.x+Y.w)*m+2&&t>Y.y*m-2&&t<(Y.y+Y.h)*m+2)continue;let a=E(e*.06,t*.06,5),o=u(),s=E(e*.012,t*.012,9);if(n!==`C`&&i>12&&s>.6&&o<.09+(s-.6)*.8){let n=3.5+u()*4;J.set((u()-.5)*.08,u()*6.28,(u()-.5)*.08),K.compose(new v(e,i-.2,t),q.setFromEuler(J),new v(n*.42,n,n*.42)),B.push(K.clone()),V.push(new p().setHSL(.3+u()*.05,.35,.12+u()*.05))}else if(n!==`C`&&a>.62&&o<.07){let n=.7+u()*1.1;J.set(0,u()*6.28,0);let r=new p().setHSL(.22+u()*.05,.38,.13+u()*.05);for(let a=0;a<3;a++){let o=n*(a===0?1:.6+u()*.25),s=a===0?0:(u()-.5)*n*1.6,c=a===0?0:(u()-.5)*n*1.6;J.set(u(),u()*6.28,u()),K.compose(new v(e+s,i+o*.4,t+c),q.setFromEuler(J),new v(o,o*.8,o)),H.push(K.clone()),U.push(r.clone().offsetHSL(0,0,a*.025))}}else if(o<0){J.set((u()-.5)*.3,0,(u()-.5)*.3);let n=.6+u()*.7;K.compose(new v(e,i+.3*n,t),q.setFromEuler(J),new v(n,n,n)),W.push(K.clone())}else if(o<.02){J.set(u()*3,u()*3,u()*3);let n=.4+u()*.9;K.compose(new v(e,i,t),q.setFromEuler(J),new v(n,n*.6,n)),G.push(K.clone())}}let X=(e,t,n,r)=>{let i=new g(e,t,n.length);n.forEach((e,t)=>{i.setMatrixAt(t,e),r&&i.setColorAt(t,r[t])}),i.castShadow=!0,i.receiveShadow=!0,O.add(i)};return X(F,I,H,U),X((()=>{let e=[new h(.05,.07,.25,5).translate(0,.12,0),new y(.5,.45,7).translate(0,.38,0),new y(.4,.4,7).translate(0,.6,0),new y(.28,.35,7).translate(0,.82,0)],t=[];for(let n of e){let e=n.toNonIndexed();t.push(...e.getAttribute(`position`).array)}let n=new f;return n.setAttribute(`position`,new S(t,3)),n.computeVertexNormals(),n})(),new s({roughness:1,flatShading:!0}),B,V),X(L,new s({color:6253360,roughness:1}),W),X(R,z,G),{group:O,jobs:k}}var N=`
+float bh(vec2 p){ p = fract(p*vec2(123.34, 456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }
+float vn(vec2 p){ vec2 i=floor(p), f=fract(p); vec2 u=f*f*(3.-2.*f);
+  return mix(mix(bh(i),bh(i+vec2(1,0)),u.x), mix(bh(i+vec2(0,1)),bh(i+vec2(1,1)),u.x), u.y); }
+float fbm(vec2 p){ float s=0., a=.5; for(int i=0;i<5;i++){ s+=a*vn(p); p=p*2.03+vec2(17.1,9.7); a*=.5; } return s/.97; }
+vec3 srgb(vec3 c){ return pow(c, vec3(2.2)); }
+`,P=`
+// Chalk face in face space: u runs along the cliff, v is height. Columns, cracks, ledges.
+vec3 chalkFace(vec2 uv){
+  float colN = fbm(vec2(uv.x*.08, uv.y*.015));
+  float facet = fbm(vec2(uv.x*.25, uv.y*.08));
+  vec3 c = mix(srgb(vec3(.62,.65,.67)), srgb(vec3(.92,.92,.90)), smoothstep(.3,.75, facet*.55 + colN*.45));
+  float crack = smoothstep(.42,.48, abs(fract(uv.x*.09 + colN*1.4) - .5));
+  float ledge = smoothstep(.44,.49, abs(fract(uv.y*.11 + colN*.9) - .5)) * step(.5, facet);
+  return mix(c, srgb(vec3(.40,.43,.46)), max(crack*.7, ledge*.5));
+}
+`;function F(e,t){let{nx:r,nz:i,step:a,heights:o,splat:c}=e,l=new f,u=new Float32Array(r*i*3);for(let e=0;e<i;e++)for(let t=0;t<r;t++){let n=e*r+t;u[n*3]=t*a,u[n*3+1]=o[n],u[n*3+2]=e*a}let d=new Uint32Array((r-1)*(i-1)*6),p=0;for(let e=0;e<i-1;e++)for(let t=0;t<r-1;t++){let n=e*r+t,i=n+1,a=n+r,o=a+1;d[p++]=n,d[p++]=a,d[p++]=i,d[p++]=i,d[p++]=a,d[p++]=o}l.setAttribute(`position`,new b(u,3)),l.setAttribute(`splat`,new b(c,4)),l.setIndex(new b(d,1)),l.computeVertexNormals();let m=new s({roughness:.95,metalness:0});m.onBeforeCompile=e=>{e.uniforms.uTime=t.uTime,e.vertexShader=e.vertexShader.replace(`#include <common>`,`#include <common>
+attribute vec4 splat;
+varying vec4 vSplat;
+varying vec3 vWP;
+varying vec3 vWN;`).replace(`#include <begin_vertex>`,`#include <begin_vertex>
+vSplat = splat;
+vWP = (modelMatrix*vec4(position,1.)).xyz;
+vWN = normalize(mat3(modelMatrix)*normal);`),e.fragmentShader=e.fragmentShader.replace(`#include <common>`,`#include <common>
+uniform float uTime;
+varying vec4 vSplat;
+varying vec3 vWP;
+varying vec3 vWN;
+${N}
+${P}`).replace(`vec4 diffuseColor = vec4( diffuse, opacity );`,`
+  vec2 p = vWP.xz;
+  float n1 = fbm(p*.02), n2 = fbm(p*.12), n3 = fbm(p*1.1);
+  vec3 grassDark = srgb(vec3(.31,.37,.20)), grassLight = srgb(vec3(.45,.50,.27)), grassSun = srgb(vec3(.55,.57,.33));
+  vec3 g = mix(grassDark, grassLight, smoothstep(.3,.7,n1));
+  g = mix(g, grassSun, smoothstep(.62,.8,n2)*.5);
+  g *= .86 + .28*n3;
+  g = mix(g, srgb(vec3(.27,.33,.17)), smoothstep(.55,.75, fbm(p*.6 + 7.))*.35); // painterly dark strokes
+  vec3 col = g;
+  // Castle site: worn turf and bare earth patches, like the concept's old foundations.
+  col = mix(col, srgb(vec3(.58,.55,.40))*(.9+.2*n3), vSplat.z*smoothstep(.58,.72,n2)*.3);
+  // Tracks: trodden earth with a grassy fringe.
+  float pw = smoothstep(.45,.65, vSplat.y + (n2-.5)*.25); // narrower than the 2-cell track band
+  col = mix(col, srgb(vec3(.66,.57,.40))*(.88+.24*n3), pw);
+  // Sand: beaches and anything near sea level.
+  float sw = smoothstep(.4,.62, vSplat.x + (n2-.5)*.3);
+  sw = max(sw, 1. - smoothstep(1.8, 3.4, vWP.y + (n2-.5)*1.5));
+  vec3 sand = srgb(vec3(.88,.77,.55))*(.92+.14*n3);
+  col = mix(col, sand, sw);
+  col = mix(col, srgb(vec3(.70,.62,.45)), (1.-smoothstep(.0,.8,vWP.y))*sw*.8);  // wet sand
+  col = mix(col, srgb(vec3(.47,.50,.42))*(.85+.3*n2), 1.-smoothstep(-2.,-.3,vWP.y)); // seabed
+  // Cliffs: by slope. Chalk with vertical streaks, layered bands and dripping moss.
+  float slope = 1. - clamp(vWN.y, 0., 1.);
+  float cw = smoothstep(.36, .58, slope + (n2-.5)*.18);
+  vec2 tw = abs(vWN.xz); tw = tw / (tw.x + tw.y + 1e-4);
+  vec3 chalk = chalkFace(vec2(vWP.z, vWP.y))*tw.x + chalkFace(vec2(vWP.x + 31., vWP.y))*tw.y;
+  float along = vWP.z*tw.x + vWP.x*tw.y;
+  float moss = smoothstep(.56,.72, fbm(vec2(along*.35, vWP.y*.1 + 3.))) * (.5 + .5*smoothstep(.5,.75,vSplat.w));
+  chalk = mix(chalk, srgb(vec3(.42,.49,.24)), moss*.75);
+  chalk = mix(chalk, srgb(vec3(.30,.33,.30)), 1.-smoothstep(-.2, 1.8, vWP.y)); // wet, dark at the waterline
+  col = mix(col, chalk, cw);
+  // Rocky rim along cliff tops.
+  col = mix(col, srgb(vec3(.62,.64,.62))*(.8+.4*n3), smoothstep(.55,.9,vSplat.w)*(1.-cw)*smoothstep(.55,.7,n2)*.6);
+  // Drifting cloud shadows.
+  col *= 1. - .16*smoothstep(.55,.72, fbm(p*.004 + vec2(uTime*.004, uTime*.002)));
+  vec4 diffuseColor = vec4(col, opacity);`)};let h=new n(l,m);return h.receiveShadow=!0,h.castShadow=!0,h}function I(t,a){let{nx:s,nz:c,heights:l,shoreDist:d}=t,f=new Uint8Array(s*c*4);for(let e=0;e<s*c;e++)f[e*4]=Math.max(0,Math.min(255,(l[e]+20)/24*255)),f[e*4+1]=Math.max(0,Math.min(255,d[e]/40*255)),f[e*4+3]=255;let p=new m(f,s,c,i);p.magFilter=e,p.minFilter=e,p.needsUpdate=!0;let h=new r(t.sizeX,t.sizeZ,240,240);h.rotateX(-Math.PI/2),h.translate(t.sizeX/2,0,t.sizeZ/2);let g=new o({transparent:!0,depthWrite:!1,uniforms:{uTime:a.uTime,uField:{value:p},uSize:{value:new u(t.sizeX,t.sizeZ)}},vertexShader:`
+      uniform float uTime; uniform vec2 uSize; uniform sampler2D uField;
+      varying vec2 vP; varying vec2 vUv;
+      void main(){
+        vec3 p = position;
+        vUv = p.xz / uSize;
+        float dist = texture2D(uField, vUv).g * 40.;
+        float swell = sin(p.x*.08 + uTime*.7)*.12 + sin(p.z*.11 - uTime*.55)*.1;
+        p.y += swell * smoothstep(1., 8., dist) + .05;
+        vP = p.xz;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(p,1.);
+      }`,fragmentShader:`
+      uniform float uTime; uniform sampler2D uField;
+      varying vec2 vP; varying vec2 vUv;
+      ${N}
+      void main(){
+        vec4 f = texture2D(uField, vUv);
+        float ground = f.r*24. - 20.;
+        float depth = -ground;
+        float dist = f.g*40.;
+        if (depth < -.3) discard;
+        float n = fbm(vP*.06 + vec2(uTime*.01, 0.));
+        float n2 = fbm(vP*.25 - vec2(0., uTime*.03));
+        vec3 shallow = srgb(vec3(.56,.74,.70)), mid = srgb(vec3(.30,.50,.55)), deep = srgb(vec3(.19,.32,.40));
+        vec3 col = mix(shallow, mid, smoothstep(.0, 2.2, depth));
+        col = mix(col, deep, smoothstep(2.5, 11., depth + (n-.5)*3.));
+        col *= .9 + .18*n2;
+        // Painted streaks on open water, drifting slowly.
+        float streak = smoothstep(.70,.74, fbm(vec2(vP.x*.03 + uTime*.004, vP.y*.16)));
+        col = mix(col, srgb(vec3(.62,.75,.78)), streak*.35*smoothstep(4.,12.,dist));
+        // Waves rolling in towards the shore, broken up by noise.
+        float phase = dist*.55 - uTime*1.1 + n*6.;
+        float wave = smoothstep(.86,.97, sin(phase)) * smoothstep(.35,.6,n2) * (1.-smoothstep(3.,13.,dist));
+        // Lapping edge foam that breathes in and out.
+        float lap = 1.1 + .55*sin(uTime*.9 + n*5.);
+        float edge = 1. - smoothstep(.15, lap + n2*.8, dist);
+        float edge2 = smoothstep(.55,.62, sin(dist*2.4 - uTime*1.6 + n*3.)) * (1.-smoothstep(1.,3.2,dist)) * .8;
+        float foam = clamp(max(max(wave, edge), edge2), 0., 1.);
+        col = mix(col, srgb(vec3(.95,.97,.96)), foam);
+        float a = mix(.42, .9, smoothstep(.2, 3.5, depth));
+        a = max(a, foam*.95);
+        gl_FragColor = vec4(col, a);
+        #include <colorspace_fragment>
+      }`}),_=new n(h,g);return _.renderOrder=2,_}function L(e,t=-16){let r=new c,{nx:i,nz:a,step:o,heights:l,sizeX:u,sizeZ:d}=e,p=new s({vertexColors:!0,roughness:1}),m=e=>{let i=e.length,a=new Float32Array(i*2*3),o=new Float32Array(i*2*3);e.forEach((e,n)=>{a.set([e.x,e.h,e.z],n*6),a.set([e.x,t,e.z],n*6+3),o.set([.36,.3,.22],n*6),o.set([.18,.14,.1],n*6+3)});let s=[];for(let e=0;e<i-1;e++){let t=e*2,n=t+1,r=t+2,i=t+3;s.push(t,n,r,r,n,i)}let c=new f;c.setAttribute(`position`,new b(a,3)),c.setAttribute(`color`,new b(o,3)),c.setIndex(s),c.computeVertexNormals();let l=new n(c,p);p.side=2,r.add(l)},h=[],g=[],v=[],y=[];for(let e=0;e<i;e++)h.push({x:e*o,z:0,h:l[e]}),g.push({x:e*o,z:d,h:l[(a-1)*i+e]});for(let e=0;e<a;e++)v.push({x:0,z:e*o,h:l[e*i]}),y.push({x:u,z:e*o,h:l[e*i+i-1]});[h,g,v,y].forEach(e=>m(e));let x=new s({color:2761242,roughness:1});for(let e of[t+2,t+4.5]){let t=new n(new _(u+.2,.5,d+.2),x);t.position.set(u/2,e,d/2),r.add(t)}let S=new s({color:4024438,transparent:!0,opacity:.82,roughness:.3}),C=(e,t)=>{let i=new Float32Array(e.length*6);e.forEach((e,n)=>{let r=Math.min(e.h,.05);i.set([e.x+t[0],.05,e.z+t[1],e.x+t[0],r,e.z+t[1]],n*6)});let a=[];for(let t=0;t<e.length-1;t++){let e=t*2;a.push(e,e+1,e+2,e+2,e+1,e+3)}let o=new f;o.setAttribute(`position`,new b(i,3)),o.setIndex(a),o.computeVertexNormals();let s=new n(o,S);s.renderOrder=1,r.add(s)};return S.side=2,C(h,[0,-.04]),C(g,[0,.04]),C(v,[-.04,0]),C(y,[.04,0]),r}export{A as a,M as i,F as n,j as o,I as r,L as t};
