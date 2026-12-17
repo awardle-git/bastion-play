@@ -1,0 +1,111 @@
+{
+ "id": "saltmere",
+ "name": "Saltmere",
+ "inspiration": "concept-art/saltmere_island.jpg",
+ "campaign": "Home fief on the mainland coast (Andrew, 16 Dec: boats only come from one side, so make it a coastline of a big island like England). First map (M1 waves 1-5).",
+ "cell_size_m": 8,
+ "width": 48,
+ "height": 48,
+ "north": "up",
+ "legend": {
+  "~": "deep water (ships)",
+  "-": "shallows (longboats only)",
+  "b": "beach (landing)",
+  "g": "grass, low ground",
+  "h": "grass, high ground",
+  "C": "cliff (impassable, climbable later with hooks)",
+  "r": "rock outcrop (impassable, blocks shot, gives cover)",
+  "p": "track (passable, the way up between levels)",
+  "S": "castle site (build area)",
+  "j": "jetty",
+  "s": "sea stack (blocks ships)"
+ },
+ "tiles": [
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhhhhhhh",
+  "hhhhhhhhhhhhhSSSSSSSSSSSSSSSSSSSSSSSShhhhhCCCCCC",
+  "CCCCCCCChhhhhhhhhhhhhhhpphhhpphhhhhhhhhCCCgggggg",
+  "ggggggggCCCChhhhhhhhhhpphhhhhpphCCCCCCCggggggggg",
+  "ggggggggggggCCCCCCCCCCppChCCCppCgggggggggggggggg",
+  "gggggggggggggggggggggpppgCgggpppgggggggggggggggg",
+  "gggggggggggggggggggggppgggggggppgggggggggggggggg",
+  "gggggggggggggggggggggppgggggggpppggrgggggggggggg",
+  "ggggggggggggggggrgggpppggggggggppggggggggggggggg",
+  "gggggggggggggggggrggppggggrggggpppgggggggggggggg",
+  "ggggggggggggggggggggppgggggrggggppgggggggggCCCCC",
+  "ggggggggggggggggggggppggggggggggppgggbggggC~~~~~",
+  "CCCCCCgggggggggggggpppggggggggbbbbbbbbgggC~~~~~~",
+  "~~~~~~CggggggbgggggppgggggggggbbbbbbbbggC~~~~~~~",
+  "~~~~~~~CCggggbbbbbbbbbbbbgggggbbbbbbbbggC~~~~~~~",
+  "~~~~~~~~~CCggbbbbbbbbbbbbggggggbbbbbbbbC~~~~~~~~",
+  "~~~~~~~~~~~CggbbbbbbbbbbbbgggggbbbbbbbbC~~~~~~~~",
+  "~~~~~~~~~~~~CCbbbbbbbbbbbbgggggbbbbbbbb-~~~~~~~~",
+  "~~~~~~~~~~~~~-bbbbbbbbbbbbbCCCCbC-------~~~~~~~~",
+  "~~~~~~~~~~~~~-bbbbbbbbbbbbb-~~---~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~---j-----------~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~j~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+ ],
+ "castle_site": {
+  "x": 13,
+  "y": 11,
+  "w": 24,
+  "h": 9
+ },
+ "landings": [
+  {
+   "id": "west",
+   "x": 14,
+   "y": 32,
+   "w": 11,
+   "h": 5,
+   "steps_to_castle": 13
+  },
+  {
+   "id": "east",
+   "x": 31,
+   "y": 30,
+   "w": 7,
+   "h": 6,
+   "steps_to_castle": 12
+  }
+ ],
+ "ship_spawns": [
+  {
+   "edge": "south",
+   "from": [
+    10,
+    47.5
+   ],
+   "to": [
+    38,
+    47.5
+   ]
+  }
+ ],
+ "sea_stacks": []
+}

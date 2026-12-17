@@ -1,0 +1,130 @@
+{
+ "id": "greyholm",
+ "name": "Greyholm",
+ "inspiration": "concept-art/island_large_b.jpg",
+ "campaign": "Third fief. Round island with three landings and standing stones: the enemy can come from almost anywhere.",
+ "cell_size_m": 8,
+ "width": 48,
+ "height": 48,
+ "north": "up",
+ "legend": {
+  "~": "deep water (ships)",
+  "-": "shallows (longboats only)",
+  "b": "beach (landing)",
+  "g": "grass, low ground",
+  "h": "grass, high ground",
+  "C": "cliff (impassable, climbable later with hooks)",
+  "r": "rock outcrop (impassable, blocks shot, gives cover)",
+  "p": "track (passable, the way up between levels)",
+  "S": "castle site (build area)",
+  "j": "jetty",
+  "s": "sea stack (blocks ships)"
+ },
+ "tiles": [
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~---CCCCCCCCC~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~-------bCgggggggggCC~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~-bbbbbbbgggggggggggrCC~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~-bbbbbbbggggggggggggggCC~~~~~~~~~~~~~",
+  "~~~~~~~~~~~--bbbbbbgggCCCCCCCggggggC~~~~~~~~~~~~",
+  "~~~~~~~~~~~~CbbbbbbgCChhhhhhhCCgggggC~~~~~~~~~~~",
+  "~~~~~~~~~~~CgbgggppphhhhhhhhhhhCgggggC~~~~~~~~~~",
+  "~~~~~~~~~~CgggggggCpSSSSSSSSSShhCggrggC~~~~~~~~~",
+  "~~~~~~~~~~CggggggChhSSSSSSSSSShhhCrgggC~~~~~~~~~",
+  "~~~~~~~~~CgggggggChhSSSSSSSSSShhhCgggggC~~~~~~~~",
+  "~~~~~~~~~CgggggrChhhSSSSSSSSSShhhhCggggC~~~~~~~~",
+  "~~~~~~~--CgggbggChhhSSSSSSSSSShhhhCggggC~~~~~~~~",
+  "~~~~~~~-bbbbbbggChhpSSSSSSSSSShhhhCgggggC~~~~~~~",
+  "~~~~~~~-bbbbbbggChppSSSSSSSSSShhhhCgggggC~~~~~~~",
+  "~~~~~~~-bbbbbbggCpppSSSSSSSSSShhhhCgggggC~~~~~~~",
+  "~~~~~~~-bbbbbbppppphSSSSSSSSSShhhCggggggC~~~~~~~",
+  "~~~~~~~-CbbbbbbpgChhSSSSSSSSSShhhCggggggC~~~~~~~",
+  "~~~~~~~~CbbbbbbgggChhhhhhhhhhhhhCgggggggC~~~~~~~",
+  "~~~~~~~~CbbbbbbggggChhhhpphhhhhCggggggggC~~~~~~~",
+  "~~~~~~~~-bbbbbbgggggCChhpphhhCCggggggggC~~~~~~~~",
+  "~~~~~~~~-bbbbbbgggggggCCppCCCggggggggggC~~~~~~~~",
+  "~~~~~~~~-CggggggrgggggggppggggggrggggggC~~~~~~~~",
+  "~~~~~~~~~~CggggggrggggggppgggggrggggggC~~~~~~~~~",
+  "~~~~~~~~~~CgrgggggggggggppggggggggggggC~~~~~~~~~",
+  "~~~~~~~~~~~CggggggggggggppgggggggggggC~~~~~~~~~~",
+  "~~~~~~~~~~~~CgggggggggggppggggggggggC~~~~~~~~~~~",
+  "~~~~~~~~~~~~~CggggggbbbbbbbbbbgggggC~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~CCggggbbbbbbbbbbgggCC~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~CCggbbbbbbbbbbgCC~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~CCgbbbbbbbbCC~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~Cbbbbbbbb-~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~-bbbbbbbb-~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~----------~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+ ],
+ "castle_site": {
+  "x": 20,
+  "y": 16,
+  "w": 10,
+  "h": 10
+ },
+ "landings": [
+  {
+   "id": "west",
+   "x": 8,
+   "y": 20,
+   "w": 6,
+   "h": 9,
+   "steps_to_castle": 7
+  },
+  {
+   "id": "south",
+   "x": 21,
+   "y": 35,
+   "w": 8,
+   "h": 5,
+   "steps_to_castle": 10
+  },
+  {
+   "id": "northwest",
+   "x": 12,
+   "y": 10,
+   "w": 6,
+   "h": 5,
+   "steps_to_castle": 5
+  }
+ ],
+ "ship_spawns": [
+  {
+   "edge": "west",
+   "from": [
+    0.5,
+    6
+   ],
+   "to": [
+    0.5,
+    42
+   ]
+  },
+  {
+   "edge": "south",
+   "from": [
+    6,
+    47.5
+   ],
+   "to": [
+    42,
+    47.5
+   ]
+  }
+ ],
+ "sea_stacks": []
+}

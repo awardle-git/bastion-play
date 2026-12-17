@@ -1,0 +1,19 @@
+{
+  "_doc": "First-pass economy (game bible: Economy and progression).",
+  "start_gold": 100,
+  "start_men": 50,
+  "start_cannon": 2,
+  "bounty_base": 100, "bounty_per_wave": 20,
+  "gold_per_kill": 1,
+  "fast_rout_bonus": 0.25,
+  "king_reward_gold_per_wave": 40,
+  "dp_win": 10, "dp_no_breach": 5, "dp_few_losses": 5, "dp_rout": 5, "few_losses_fraction": 0.1,
+  "xp_per_kill": 1, "xp_per_ship": 20, "xp_win": 50,
+  "xp_levels": [0, 100, 230, 380, 560],
+  "recruit_gold_per_man": { "archers": 20, "pikemen": 20, "swordsmen": 25, "gunners": 20 },
+  "recruit_dp_per_man": 3,
+  "repair_gold_per_hp": 0.5,
+  "repair_dp_per_hp": 0.2,
+  "upkeep_gold_per_man": 1,
+  "new_cannon_gold": 150
+}

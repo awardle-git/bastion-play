@@ -1,0 +1,58 @@
+{
+ "_doc": "Tobias Hale, the old master gunner, coaches the player through wave 1 (the tutorial). Each line shows once, when its trigger first happens; play carries on while he speaks and each line clears after 5 s. Triggers are battle event kinds or phase names.",
+ "speaker": "Tobias Hale, master gunner",
+ "lines": [
+  {
+   "trigger": "fortify",
+   "text": "God keep you, my lord. Tobias Hale, master gunner, forty years on these walls. The King's men are posted as custom has it: archers and pikemen on the walls, swordsmen held in the courtyard as a reserve. Change any post on the right, then cry 'To the walls!'"
+  },
+  {
+   "trigger": "battle_start",
+   "text": "Sail ho! A Castavaran caravel, coming round from the west. Two guns are yours: pick one with the cards below or keys 1 and 2. Tap the sea once to set your crosshairs, then tap the crosshairs to fire. A double tap fires at once."
+  },
+  {
+   "trigger": "first_shot",
+   "text": "A ball takes its time to fly, my lord. Set the crosshairs where she WILL be, a ship's length ahead of her bow. Move them and the crew needs two seconds to lay the gun again."
+  },
+  {
+   "trigger": "first_miss",
+   "text": "Short, or long, no shame in it. Sponge, load, and lead her more. Watch the bar on the gun's card: loading, then aiming."
+  },
+  {
+   "trigger": "first_hit",
+   "text": "A hit! Every ball through her timbers kills men aboard. The fewer that reach the beach, the fewer we fight on the walls."
+  },
+  {
+   "trigger": "boat_launch",
+   "text": "She's dropping boats! Those longboats are fat targets. Hit one and the whole boatload goes to the bottom."
+  },
+  {
+   "trigger": "landed",
+   "text": "They're ashore. Our cohorts fight on their own, but you command them: tap a banner for orders. Tap the chosen cannon's card again to put the gun down, then tap the ground to march the men there. Or set the crosshairs on the beach and rake them with the guns."
+  },
+  {
+   "trigger": "ladder_up",
+   "text": "Ladders on the wall! Pikemen shove them off, and the lads drop stones from the piles on the wall walk. Keep a cohort on every wall they climb."
+  },
+  {
+   "trigger": "on_wall",
+   "text": "They're over the wall! Order the swordsmen to counter-attack, or they'll make for the keep."
+  },
+  {
+   "trigger": "gate_broken",
+   "text": "The gate's down! Every free man to the courtyard, my lord. If they hold the keep, Saltmere is lost."
+  },
+  {
+   "trigger": "enemy_retreat",
+   "text": "They break! Look at them run for the boats. That's the way of it: break their spirit and the day is ours."
+  },
+  {
+   "trigger": "victory",
+   "text": "Saltmere stands, my lord. Tonight the masons mend the walls and the King's purse buys new men. They'll be back at dawn."
+  },
+  {
+   "trigger": "defeat",
+   "text": "We're overrun... Fall back, my lord. We'll try again."
+  }
+ ]
+}

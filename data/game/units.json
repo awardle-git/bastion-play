@@ -1,0 +1,60 @@
+{
+  "_doc": "Cohort unit types for the first iteration (game bible: Cohorts and orders). Engine-neutral: the Unity port loads this file unchanged. Speeds in m/s, ranges in m, dps is damage per second per man before armour, cover and morale.",
+  "armor": {
+    "none":   { "pierce": 0.0,  "slash": 0.0,  "crush": 0.0 },
+    "light":  { "pierce": 0.2,  "slash": 0.25, "crush": 0.05 },
+    "medium": { "pierce": 0.4,  "slash": 0.45, "crush": 0.1 },
+    "heavy":  { "pierce": 0.65, "slash": 0.6,  "crush": 0.15 }
+  },
+  "types": {
+    "archers": {
+      "label": "Archers", "hp_per_man": 50, "armor": "none", "speed": 2.6,
+      "melee": { "dps": 1.2, "type": "slash" },
+      "ranged": { "dps": 2.0, "type": "pierce", "range": 70 },
+      "ladder_push": 0.0, "gate_dps": 0.5,
+      "models": { "albryn": "albryn_archer", "castavar": "castavar_archer" },
+      "orders": ["hold", "advance", "retreat", "attack", "man_walls", "fortify", "volley"]
+    },
+    "pikemen": {
+      "label": "Pikemen", "label_one": "Pikeman",
+      "side_labels": { "castavar": "Halberdmen" }, "side_labels_one": { "castavar": "Halberdman" }, "hp_per_man": 70, "armor": "light", "speed": 2.3,
+      "melee": { "dps": 2.6, "type": "pierce" },
+      "ladder_push": 0.0045, "gate_dps": 1.0,
+      "models": { "albryn": "albryn_pikeman", "castavar": "castavar_pikeman" },
+      "orders": ["hold", "advance", "retreat", "attack", "man_walls", "counter_breach", "fortify"]
+    },
+    "swordsmen": {
+      "label": "Swordsmen", "hp_per_man": 90, "armor": "medium", "speed": 2.4,
+      "melee": { "dps": 3.6, "type": "slash" },
+      "ladder_push": 0.0015, "gate_dps": 2.0,
+      "models": { "albryn": "albryn_swordsman", "castavar": "castavar_swordsman" },
+      "orders": ["hold", "advance", "retreat", "attack", "man_walls", "counter_breach", "fortify"]
+    },
+    "gunners": {
+      "label": "Gun crew", "hp_per_man": 60, "armor": "none", "speed": 2.4,
+      "melee": { "dps": 0.8, "type": "crush" },
+      "ladder_push": 0.0, "gate_dps": 0.5,
+      "models": { "albryn": "albryn_gunner", "castavar": "castavar_gunner" },
+      "orders": ["hold", "retreat"]
+    }
+  },
+  "cohort": { "default_size": 10, "min_size": 5, "max_size": 20 },
+  "cover": { "open": 0.0, "wall": 0.5, "tower": 0.75, "gate": 0.6, "inside": 0.0, "fortify_bonus": 0.15 },
+  "melee_from_wall_factor": 0.6,
+  "elevated_range_bonus": 0.2,
+  "morale": {
+    "start": 70, "max": 100, "recover_per_s": 1.0, "recover_cap": 70, "calm_seconds": 5,
+    "death": -2.0, "death_ref_size": 10,
+    "shock_loss_fraction": 0.25, "shock_window_s": 30, "shock": -20,
+    "ship_sunk": -10, "cannon_near": -6, "rout_nearby": 10,
+    "waver_below": 30, "rout_below": 10, "rally_at": 35, "routing_recover_per_s": 0.6,
+    "waver_factor": 0.7, "side_retreat_below": 25,
+    "fortify_bonus_per_s": 0.5
+  },
+  "fortified_cover_bonus": 0.15,
+  "volley": { "period_s": 6, "damage_factor": 1.25 },
+  "ram": {
+    "_doc": "A battering ram: a crew of swordsmen carries it from its own longboat to the gate and swings it every hit_period_s for hit_damage (less with fewer men). Below min_crew they drop it and hack at the gate like other men.",
+    "label": "Battering ram", "crew": 12, "min_crew": 5, "hit_damage": 35, "hit_period_s": 3, "speed_factor": 0.75
+  }
+}

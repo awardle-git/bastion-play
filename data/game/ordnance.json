@@ -1,0 +1,39 @@
+{
+  "_doc": "Guns. flight_time = base + distance / speed. Scatter is a normal spread in metres that grows with distance.",
+  "saker": {
+    "label": "Saker",
+    "crew": 3,
+    "reload_s": 9,
+    "range": 270,
+    "flight_base_s": 0.5,
+    "shot_speed": 120,
+    "scatter_base_m": 1.0,
+    "scatter_per_m": 0.018,
+    "hull_damage": 150,
+    "waterline_chance": 0.15,
+    "waterline_factor": 2.0,
+    "rigging_chance": 0.25,
+    "rigging_slow": 0.8,
+    "boat_hit_radius": 3.0,
+    "men_radius": 7.0,
+    "men_damage": 70,
+    "type": "crush",
+    "cost_gold": 150
+  },
+  "ship_gun": {
+    "label": "Deck gun",
+    "reload_s": 18,
+    "range": 230,
+    "accuracy": 0.55,
+    "structure_damage": 30,
+    "crew_kill_chance": 0.15,
+    "men_damage": 60
+  },
+  "stones": {
+    "label": "Dropped stones",
+    "reload_s": 4,
+    "damage": 40,
+    "type": "crush",
+    "_doc": "Each cohort posted on a wall section or the gate drops stones on enemies at the wall base (ladders, gate). Stone piles sit on the wall walk."
+  }
+}

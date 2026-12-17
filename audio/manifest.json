@@ -1,0 +1,464 @@
+{
+  "source": "ElevenLabs flow oFACnLHTUXncdz9p9ffl",
+  "generated": "2026-12-15",
+  "assets": {
+    "amb_courtyard_loop": {
+      "file": "audio/sfx/amb_courtyard_loop.mp3",
+      "kind": "sfx",
+      "loop": true,
+      "generation_id": "MBQcLqd6jOHRvNqbMWhK",
+      "alternates": [
+        "6pvFx4ndF6w4PFp3A8yB",
+        "D3ljoBUk7ROBTEtZ3p3y",
+        "yS7Utgmdnk28ovItD4Pr"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Castle courtyard ambience, distant blacksmith hammering, murmuring soldiers, chickens, footsteps on cobbles",
+      "duration_s": 20,
+      "trimmed_lead_silence": false
+    },
+    "amb_surf_loop": {
+      "file": "audio/sfx/amb_surf_loop.mp3",
+      "kind": "sfx",
+      "loop": true,
+      "generation_id": "kiS7Ydv2LYtbTdn85765",
+      "alternates": [
+        "0HOpEEsC7mAq0aISNyMK",
+        "WbwEoTKSqs6JJPY5JdAF",
+        "iUNrrnl1T8TC6ygsBUfV"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Waves breaking on a rocky shore with distant seagulls, steady surf, no music",
+      "duration_s": 20,
+      "trimmed_lead_silence": false
+    },
+    "amb_wind_loop": {
+      "file": "audio/sfx/amb_wind_loop.mp3",
+      "kind": "sfx",
+      "loop": true,
+      "generation_id": "mcyap7F63r2RFO4ZcEhu",
+      "alternates": [
+        "fwkxXz3KbQtULXDkw8Z9",
+        "mZBBNUagLpI85G4vCXX4",
+        "oeo6JOL9hY53kozP4IpP"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Strong coastal wind gusting over cliffs and stone battlements, no music",
+      "duration_s": 20,
+      "trimmed_lead_silence": false
+    },
+    "arrow_hits": {
+      "file": "audio/sfx/arrow_hits.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "TjkRMkO5KAfUSlgtDOEl",
+      "alternates": [
+        "LOZQGiPEuvVV4cDLxrLW",
+        "XWowaNTbr0RwAGQq9U8T"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Arrows thudding into wooden shields and earth, several rapid impacts",
+      "duration_s": 2,
+      "trimmed_lead_silence": true
+    },
+    "bow_volley": {
+      "file": "audio/sfx/bow_volley.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "4nX77xAiP5xoSDcnOZI6",
+      "alternates": [
+        "ajhWoKOsaSzL4Rkzmrip",
+        "pyt8R5bQ8HUbYf85hUEJ"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Volley of many longbow arrows released at once, bowstrings twang, arrows whoosh overhead",
+      "duration_s": 2.48,
+      "trimmed_lead_silence": true
+    },
+    "cannon_fire": {
+      "file": "audio/sfx/cannon_fire.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "xfKH9HAGkVeUXl56vNlM",
+      "alternates": [
+        "9BpmjSCm8Uv30hoiQMZX",
+        "QszeRuPtcc8lthfQaDIm"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Heavy bronze cannon firing, deep booming black powder blast, rolling echo across open sea",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "cannon_fire_distant": {
+      "file": "audio/sfx/cannon_fire_distant.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "nEeNWKd2RnghwCJMQcPe",
+      "alternates": [
+        "MvV4T0XiL1RpHXP9FTYm",
+        "WmD5p9Ie59wu9y9ooDuQ",
+        "qqzrXghoRrgmKTaDw3Si"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Distant cannon shot from a ship far out at sea, muffled low boom, long echo",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "cannon_reload": {
+      "file": "audio/sfx/cannon_reload.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "gCRw9NE1x4dcnT9MzXQz",
+      "alternates": [
+        "bEgq5furpYiwgi7radcW",
+        "fj6c2feknj6XkgKpHNNr",
+        "oUt9vQrJbkXQwInTkR29"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Muzzle-loading cannon being reloaded, ramrod pushed down an iron barrel, metal scrape and knock",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "cue_breach_horn": {
+      "file": "audio/sfx/cue_breach_horn.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "jhu4TNXskeLzluAayegn",
+      "alternates": [
+        "N7gQ7XhRexHShfZeR4Ns",
+        "hDKmOsTy1gGZthNr7PAf",
+        "wJB76NgWDdRNBbQOyaGY"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Low war horn blast signalling danger, long and mournful",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "cue_rout_cheer": {
+      "file": "audio/sfx/cue_rout_cheer.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "etegNAzmOq1DA5V0zUnu",
+      "alternates": [
+        "GeWjL2F3YcJcMGW8fTef",
+        "IL7UmTo6FRxM2Vp6wHs8",
+        "pD2C3qYgehDNSpj854Mi"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Crowd of soldiers cheering in victory, raised shouts and clashing weapons, no words",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "cue_ship_sighted": {
+      "file": "audio/sfx/cue_ship_sighted.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "wSjsRYCsOemLTISb0JLB",
+      "alternates": [
+        "ECiUPLfvIBDEp7kZpdXh",
+        "SIyM6noJ9Jq2yIVULh2r",
+        "cUzBcDsS2JUHOH29Rpzu"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Bronze alarm bell ringing urgently from a castle tower, several fast strokes",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "cue_wave_lost": {
+      "file": "audio/sfx/cue_wave_lost.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "sTjYOWZ2yOHoO6v8l5Bv",
+      "alternates": [
+        "QoWJ414wJpiSLJJRDi2y",
+        "TX5JpqzcilQ8tiyLfrDo",
+        "ZZ7ez6hmq4pMJfWBkz58"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Short somber phrase on low brass with a muffled funeral drum, defeat",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "cue_wave_won": {
+      "file": "audio/sfx/cue_wave_won.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "U1ltqAD7icGg5KBSf7S3",
+      "alternates": [
+        "OI5mjxNR5biHVemrTebu",
+        "aFjKAlotTWRYYJxuRQAF",
+        "wIys5Shs8dFdLUiwq4am"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Short triumphant renaissance fanfare on natural trumpets with a snare drum roll",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "gate_break": {
+      "file": "audio/sfx/gate_break.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "VlZ755aVIzdmzZt98Sfq",
+      "alternates": [
+        "NtOumI2fPpBkZbPPa7Kz",
+        "Z2nxfAbpCYzQOJFH7Kw1"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Massive wooden gate splintering and bursting apart, iron bands snapping, planks crashing down",
+      "duration_s": 3,
+      "trimmed_lead_silence": true
+    },
+    "grapple_throw": {
+      "file": "audio/sfx/grapple_throw.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "bhbNDUsQhLw3cEL97fcw",
+      "alternates": [
+        "BExMWwg5Et7yNou1l3Jo",
+        "Bhq80Eppunn4CwiEHaMp"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Iron grappling hook thrown on a rope, rope whoosh, metal hook clanks and catches on stone",
+      "duration_s": 2,
+      "trimmed_lead_silence": true
+    },
+    "hull_creak_loop": {
+      "file": "audio/sfx/hull_creak_loop.mp3",
+      "kind": "sfx",
+      "loop": true,
+      "generation_id": "619vYBQj8Bn0zMsh3Zq7",
+      "alternates": [
+        "Q3yq25VrgdOaLKc9toWY",
+        "dWD7evxGbLFPRc0Vxhad"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Old wooden sailing ship creaking on a gentle swell, groaning timbers and straining ropes",
+      "duration_s": 10,
+      "trimmed_lead_silence": false
+    },
+    "impact_stone": {
+      "file": "audio/sfx/impact_stone.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "ldo84X647nMyjDVhDGmt",
+      "alternates": [
+        "3DvuoRT1BBmwEZkBHf4v",
+        "faHBX3qrRehgEkYUYTle"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Cannonball striking a thick stone castle wall, heavy thud, crumbling rock and falling grit",
+      "duration_s": 2,
+      "trimmed_lead_silence": true
+    },
+    "impact_water": {
+      "file": "audio/sfx/impact_water.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "ZKRw7rk9KlwZY4RoPG7G",
+      "alternates": [
+        "6FFl95pk8zT73cVISA2S",
+        "hPojMvhNSCjUdbeGZSxa"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Cannonball plunging into the sea, heavy splash and spray falling back",
+      "duration_s": 2,
+      "trimmed_lead_silence": false
+    },
+    "impact_wood": {
+      "file": "audio/sfx/impact_wood.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "lMqls4x9q0P9r6lI0wuZ",
+      "alternates": [
+        "4kqvLCnch6LJ9UfWWhaX",
+        "fOK0rfSEq1U620oBqX2E"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Cannonball smashing into a wooden ship hull, loud splintering timber crack",
+      "duration_s": 2,
+      "trimmed_lead_silence": false
+    },
+    "ladder_slam": {
+      "file": "audio/sfx/ladder_slam.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "a1QHI0PheACOxu1KiePj",
+      "alternates": [
+        "Glr3FjWo1oguqW4G3XRa",
+        "ruBru5zIIm3Bwbx3orsI"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Heavy wooden siege ladder slamming against a stone wall, wooden clatter",
+      "duration_s": 1.48,
+      "trimmed_lead_silence": false
+    },
+    "mast_break": {
+      "file": "audio/sfx/mast_break.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "Z2paK7PFbqfD8cN7BJ5X",
+      "alternates": [
+        "2tMBv6E8bBWdmSyLdGeY",
+        "KdPpDIUwot4Qfw1xD53B"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Wooden ship mast cracking and toppling, rigging ropes snapping, crash into water",
+      "duration_s": 4,
+      "trimmed_lead_silence": true
+    },
+    "music_battle": {
+      "file": "audio/music/music_battle.mp3",
+      "kind": "music",
+      "loop": true,
+      "generation_id": "HQWuFqEFZFbQBXjmu6kU",
+      "alternates": [
+        "FgPvUKx74TE5Y2tRhLNR"
+      ],
+      "model": "eleven_music_v2_5",
+      "prompt": "Instrumental renaissance-era battle music for a castle defense game. Driving war drums and field snare, piercing fifes, low strings and sackbut brass, tense and urgent with heroic swells. A dark Iberi",
+      "duration_s": 150,
+      "trimmed_lead_silence": false
+    },
+    "music_menu": {
+      "file": "audio/music/music_menu.mp3",
+      "kind": "music",
+      "loop": true,
+      "generation_id": "GLmmDzRL8XyfunGwSrc9",
+      "alternates": [
+        "kaWDjK93c49JYy8nWzoL"
+      ],
+      "model": "eleven_music_v2_5",
+      "prompt": "Instrumental renaissance-era title theme for a castle defense game. Stately, heroic and a little wistful. Lute, recorder, viol consort and a soft frame drum, with a bold brass statement of the main me",
+      "duration_s": 120,
+      "trimmed_lead_silence": false
+    },
+    "pike_thrust": {
+      "file": "audio/sfx/pike_thrust.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "IG2a4tG7i7jrHYHVeiYx",
+      "alternates": [
+        "DgvJYLSBrl615EUndNcM",
+        "RWnaUIQo3zDkhHcauW96"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Long wooden pike thrust forward and striking a shield, shaft rattle and dull thump",
+      "duration_s": 1.48,
+      "trimmed_lead_silence": false
+    },
+    "ram_hit": {
+      "file": "audio/sfx/ram_hit.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "WAAz5VTylEoh2Gyh5Gda",
+      "alternates": [
+        "pJD1DomWmEJtXLXdH8Ip",
+        "uyA073EIoDz16lseH7wh"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Battering ram hitting a thick oak castle gate, deep wooden boom with iron rattle and creak",
+      "duration_s": 2,
+      "trimmed_lead_silence": false
+    },
+    "sail_flap": {
+      "file": "audio/sfx/sail_flap.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "6JEL9fsJ5eHA2GlnsZ3q",
+      "alternates": [
+        "VrhhrUsM1SxuB9Y0g2cd",
+        "rVNOf7zXmNjyFdERDAbP"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Heavy canvas sails flapping and snapping in strong wind",
+      "duration_s": 3,
+      "trimmed_lead_silence": false
+    },
+    "ship_sinking": {
+      "file": "audio/sfx/ship_sinking.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "6VQmy3DZGoxgiVGWf3qr",
+      "alternates": [
+        "UM9KLGlkyNAMOfk7Ql66",
+        "fVI7oa41ypH5nOMysDHc"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Wooden ship sinking, water rushing in, timbers groaning, large bubbles and gurgling",
+      "duration_s": 6,
+      "trimmed_lead_silence": true
+    },
+    "stones_drop": {
+      "file": "audio/sfx/stones_drop.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "IZqrt2PgW7jpwL42p4Kl",
+      "alternates": [
+        "DbotytE3FXd8Kz5Waqqw",
+        "QtfFz7rShNOZwDYQOjIe"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Large stones dropped from a height, falling and landing with heavy thuds on earth and wood",
+      "duration_s": 2,
+      "trimmed_lead_silence": false
+    },
+    "sword_clash": {
+      "file": "audio/sfx/sword_clash.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "TY2c36KSPDNr5t0hz0uX",
+      "alternates": [
+        "Je28CIyA2ZEEZpI2IVTz",
+        "MGSbTCYJ8ZuGnxlMisGf"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Steel swords clashing in close melee, several sharp clangs and scrapes, no voices",
+      "duration_s": 2.48,
+      "trimmed_lead_silence": true
+    },
+    "ui_confirm": {
+      "file": "audio/sfx/ui_confirm.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "1bU21Qi4IGDxlAV84unm",
+      "alternates": [
+        "2cLPCDvuhJKNKA2UVIrI",
+        "5Z1ScL1HR5ExnZrSDdVH",
+        "RfprQ58QmP1ljyzdhjaL"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Sword drawn quickly from a leather scabbard, short bright metallic ring",
+      "duration_s": 1,
+      "trimmed_lead_silence": false
+    },
+    "ui_move": {
+      "file": "audio/sfx/ui_move.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "28gEG4qlCqo3CdODbTgw",
+      "alternates": [
+        "4ql1s1sRCdCgvkeahv4m",
+        "Ak4UFBodCzBfxc2Jiled",
+        "PGO93m3IETF7lNO0jucZ"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Soft short wooden tick, like a game piece tapped on a wooden board",
+      "duration_s": 0.48,
+      "trimmed_lead_silence": false
+    },
+    "wall_collapse": {
+      "file": "audio/sfx/wall_collapse.mp3",
+      "kind": "sfx",
+      "loop": false,
+      "generation_id": "JjIH6QJGUWfOgHFrNnPb",
+      "alternates": [
+        "7P8Cf0QOzHTG7OLJRJS2",
+        "Y2BOOcXOpB5gCKN4nb4B"
+      ],
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Stone castle wall section collapsing, deep rumble, avalanche of rubble and boulders",
+      "duration_s": 4,
+      "trimmed_lead_silence": false
+    }
+  }
+}

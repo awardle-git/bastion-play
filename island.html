@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Saltmere battle map preview</title>
+    <meta name="claude:search" content="A 3D preview of the Saltmere battle map for the Bastion castle defence game: a diorama island with chalk cliffs, beaches, animated shoreline waves, a castle and troops. Drag to orbit and scroll to zoom." />
+    <script type="module" crossorigin src="./assets/island-qLDec2mS.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-BC0tBPtY.js">
+    <link rel="modulepreload" crossorigin href="./assets/OrbitControls-vZgNVUGP.js">
+    <link rel="modulepreload" crossorigin href="./assets/terrainMesh-CTEhlU3E.js">
+    <link rel="stylesheet" crossorigin href="./assets/island-Diit0EUA.css">
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <header>
+      <h1>Saltmere</h1>
+      <p>Battle map preview, built from the map grid</p>
+    </header>
+    <div id="status"></div>
+    <footer>
+      <label><input type="checkbox" id="army" checked /> Castle, ships and troops</label>
+      <label><input type="checkbox" id="spin" /> Slow turn</label>
+      <span class="hint">Drag to orbit, scroll or pinch to zoom</span>
+    </footer>
+  </body>
+</html>

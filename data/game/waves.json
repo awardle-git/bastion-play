@@ -1,0 +1,378 @@
+{
+  "_doc": "Act I waves. Waves 1-5 are at Saltmere; from wave 6 the King sends the garrison to Chalkhead (map: chalkhead), its second fief. Each ship enters on a route at a time (s) and lands at a landing. Troops by cohort type; landed men form cohorts of up to 10. rams: battering rams aboard, each landed in its own longboat with a crew (units.json ram).",
+  "difficulty": {
+    "_doc": "Andrew, 17 Dec: difficulty changes how many ships come (so how many men), not the men per ship. Each wave lists its ships for Squire; Knight adds extra_ships and Lord more, cycling through the wave's own ships (copies carry no rams and sail in later, ship_gap_s apart). ships_by_difficulty on a wave overrides the count. reward scales gold earned and XP (not upkeep); enemy_morale scales the invaders' starting morale.",
+    "ship_gap_s": 60,
+    "levels": {
+      "Squire": {
+        "extra_ships": 0,
+        "reward": 1.0,
+        "enemy_morale": 0.95
+      },
+      "Knight": {
+        "extra_ships": 1,
+        "reward": 1.2,
+        "enemy_morale": 1.0
+      },
+      "Lord": {
+        "extra_ships": 2,
+        "reward": 1.25,
+        "enemy_morale": 1.05
+      }
+    }
+  },
+  "waves": [
+    {
+      "n": 1,
+      "name": "The first sail",
+      "tutorial": true,
+      "ships": [
+        {
+          "type": "caravel",
+          "at": 0,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 10
+          }
+        },
+        {
+          "type": "pinnace",
+          "at": 55,
+          "route": "from_east",
+          "landing": "east",
+          "troops": {
+            "swordsmen": 10,
+            "archers": 5
+          }
+        }
+      ],
+      "ships_by_difficulty": {
+        "Squire": 1,
+        "Knight": 2,
+        "Lord": 3
+      }
+    },
+    {
+      "n": 2,
+      "name": "Privateers",
+      "ships": [
+        {
+          "type": "caravel",
+          "at": 0,
+          "route": "from_east",
+          "landing": "east",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 10
+          }
+        },
+        {
+          "type": "caravel",
+          "at": 25,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 5,
+            "archers": 10
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "name": "Arroyo's raid",
+      "ships": [
+        {
+          "type": "pinnace",
+          "at": 0,
+          "route": "from_south",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 10,
+            "archers": 5
+          }
+        },
+        {
+          "type": "caravel",
+          "at": 10,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 10
+          }
+        },
+        {
+          "type": "caravel",
+          "at": 20,
+          "route": "from_east",
+          "landing": "east",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 10,
+            "archers": 5
+          }
+        },
+        {
+          "type": "pinnace",
+          "at": 45,
+          "route": "from_east",
+          "landing": "east",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 5
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "name": "The ram",
+      "ships": [
+        {
+          "type": "caravel",
+          "at": 0,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 10
+          },
+          "rams": 1
+        },
+        {
+          "type": "caravel",
+          "at": 8,
+          "route": "from_east",
+          "landing": "east",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 10
+          }
+        },
+        {
+          "type": "caravel",
+          "at": 30,
+          "route": "from_south",
+          "landing": "east",
+          "troops": {
+            "swordsmen": 15,
+            "archers": 10
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "name": "Arroyo returns",
+      "ships": [
+        {
+          "type": "caravel",
+          "at": 0,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 10,
+            "archers": 5
+          }
+        },
+        {
+          "type": "caravel",
+          "at": 0,
+          "route": "from_east",
+          "landing": "east",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 10,
+            "archers": 5
+          },
+          "rams": 1
+        },
+        {
+          "type": "caravel",
+          "at": 25,
+          "route": "from_south",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 10
+          }
+        },
+        {
+          "type": "pinnace",
+          "at": 45,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 10,
+            "archers": 5
+          }
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "name": "Chalkhead",
+      "map": "chalkhead",
+      "ships": [
+        {
+          "type": "caravel",
+          "at": 0,
+          "route": "from_east",
+          "landing": "southeast",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 10
+          },
+          "rams": 1
+        },
+        {
+          "type": "caravel",
+          "at": 15,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 5,
+            "archers": 10
+          }
+        },
+        {
+          "type": "pinnace",
+          "at": 40,
+          "route": "from_south",
+          "landing": "southeast",
+          "troops": {
+            "swordsmen": 10,
+            "archers": 5
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "name": "The pincer",
+      "map": "chalkhead",
+      "ships": [
+        {
+          "type": "caravel",
+          "at": 0,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 10,
+            "archers": 10
+          }
+        },
+        {
+          "type": "caravel",
+          "at": 20,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 10
+          },
+          "rams": 1
+        },
+        {
+          "type": "caravel",
+          "at": 30,
+          "route": "from_east",
+          "landing": "southeast",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 10,
+            "archers": 5
+          }
+        },
+        {
+          "type": "pinnace",
+          "at": 45,
+          "route": "from_south",
+          "landing": "southeast",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 5
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "name": "Arroyo's armada",
+      "map": "chalkhead",
+      "ships": [
+        {
+          "type": "caravel",
+          "at": 0,
+          "route": "from_east",
+          "landing": "southeast",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 10,
+            "archers": 10
+          },
+          "rams": 1
+        },
+        {
+          "type": "caravel",
+          "at": 5,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 10,
+            "archers": 10
+          },
+          "rams": 1
+        },
+        {
+          "type": "caravel",
+          "at": 25,
+          "route": "from_south",
+          "landing": "southeast",
+          "troops": {
+            "swordsmen": 15,
+            "pikemen": 5,
+            "archers": 10
+          }
+        },
+        {
+          "type": "caravel",
+          "at": 40,
+          "route": "from_west",
+          "landing": "west",
+          "troops": {
+            "swordsmen": 10,
+            "pikemen": 10,
+            "archers": 5
+          }
+        },
+        {
+          "type": "pinnace",
+          "at": 60,
+          "route": "from_south",
+          "landing": "southeast",
+          "troops": {
+            "swordsmen": 10,
+            "archers": 5
+          }
+        }
+      ]
+    }
+  ]
+}

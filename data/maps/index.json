@@ -1,0 +1,24 @@
+{
+ "maps": [
+  {
+   "id": "saltmere",
+   "name": "Saltmere",
+   "file": "data/maps/saltmere.json"
+  },
+  {
+   "id": "chalkhead",
+   "name": "Chalkhead",
+   "file": "data/maps/chalkhead.json"
+  },
+  {
+   "id": "greyholm",
+   "name": "Greyholm",
+   "file": "data/maps/greyholm.json"
+  },
+  {
+   "id": "watchcliff",
+   "name": "Watchcliff",
+   "file": "data/maps/watchcliff.json"
+  }
+ ]
+}

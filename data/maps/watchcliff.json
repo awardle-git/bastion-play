@@ -1,0 +1,124 @@
+{
+ "id": "watchcliff",
+ "name": "Watchcliff",
+ "inspiration": "concept-art/map_section.jpg",
+ "campaign": "Mainland coast. One long bay beach and a gully track, but sea stacks force ships into a narrow lane.",
+ "cell_size_m": 8,
+ "width": 48,
+ "height": 48,
+ "north": "up",
+ "legend": {
+  "~": "deep water (ships)",
+  "-": "shallows (longboats only)",
+  "b": "beach (landing)",
+  "g": "grass, low ground",
+  "h": "grass, high ground",
+  "C": "cliff (impassable, climbable later with hooks)",
+  "r": "rock outcrop (impassable, blocks shot, gives cover)",
+  "p": "track (passable, the way up between levels)",
+  "S": "castle site (build area)",
+  "j": "jetty",
+  "s": "sea stack (blocks ships)"
+ },
+ "tiles": [
+  "ggggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhh",
+  "ggggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhh",
+  "ggggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhh",
+  "ggggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhh",
+  "ggggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhh",
+  "ggggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhh",
+  "ggggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhh",
+  "gggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhhh",
+  "gggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhhh",
+  "gggggggggggggggggggggggChhhhhhhhhhhhhhhhhhhhhhhh",
+  "ggggggggggrggggggggggggChhhhhhSSSSSSSSSSShhhhhhh",
+  "ggggggggggggggggggggggChhhhhhhSSSSSSSSSSShhhhhhh",
+  "ggggggggggggggggggggggChhhhhhhSSSSSSSSSSShhhhhhh",
+  "gggggggggggggggggggggggChhhhhhSSSSSSSSSSShhhhhhh",
+  "ggggggggggggggrrgggggggChhhhhhSSSSSSSSSSShhhhhhh",
+  "ggggggggggggggggggggggggChhhhhSSSSSSSSSSShhhhhhh",
+  "gggggggggggggggggggggggggChhhhSSSSSSSSSSShhhhhhh",
+  "gggggggggggggggggggggggggChhhhSSSSSSSSSSShhhhhhh",
+  "ggggggggggggggggggggggggggChhhSSSSSSSSSSShhhhhhh",
+  "ggggggggggggggggggggggggggChhhpphhhhhhhhhhhhhhhh",
+  "gggggggggggggggggggggggggggChhpphhhhhhhhhhhhhhhh",
+  "ggggggggggggggggggggggggggggCpphhhhhhhhhhhhhhhhh",
+  "CCCCCCggggggggggggrgggggggggpphhhhhhhhhhhhhhhhhh",
+  "~~~~~~CCgggggggggggggggggggpppChhhhhhhhhhhhhhhhh",
+  "~~~~~~~~CgggggggggggggggggpppggChhhhhhhhhhhhhhhh",
+  "~~~~~~~~~CggggggggggggggggppgggChhhhhhhhhhhhhhhh",
+  "~~~~~~~~~CgggggggggggggggppgggggChhhhhhhhhhhhhhh",
+  "~~~~~~~~~~CgggggggggggggpppggggggChhhhhhhhhhhhhh",
+  "~~~~~~~~s~~CggggggggggggppggggggggCCCCChhhhhhhhh",
+  "~~~~~~~~~~~CgggggggggggpppbggggggggggggCCCCCCCCC",
+  "~~~~~~~~~~~~Cggbbbbbbbbbbbbggggggggggggggggggggg",
+  "~~~~~~~~~~~~~Cgbbbbbbbbbbbbbgggggggggggggggggggg",
+  "~~~~~~~s~~~~~Cggbbbbbbbbbbbbgggggggggrgggggggggg",
+  "~~~~~~~~~~s~~~Cgbbbbbbbbbbbbbgggggggggrggggggggg",
+  "~~~~~~~~~~~~~~~Cbbbbbbbbbbbbbggggggggggggggggggg",
+  "~~~~~~~~~~~~~~~Cbbbbbbbbbbbbbbgggggggggggggggggg",
+  "~~~~~~~~~~~~~~~-Cbbbbbbb-----CCCgggggggggggggggg",
+  "~~~~~~s~~~~~~~~~-b-------~~~~~~~Cggggggggggggggg",
+  "~~~~~~~~~~~~~~~~---~~~~~~~~~~~~~Cggggggggggggggg",
+  "~~~~~~~~~~~~s~~~~~~~~~~~~~~~~~~~~Cgggggggggggggg",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Cgggggggggggggg",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Cgggggggggggggg",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Cgggggggggggggg",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Cggggggggggggg",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Cggggggggggggg",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Cggggggggggggg",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Cggggggggggggg",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Cggggggggggggg"
+ ],
+ "castle_site": {
+  "x": 30,
+  "y": 10,
+  "w": 11,
+  "h": 9
+ },
+ "landings": [
+  {
+   "id": "bay",
+   "x": 16,
+   "y": 30,
+   "w": 12,
+   "h": 6,
+   "steps_to_castle": 16
+  }
+ ],
+ "ship_spawns": [
+  {
+   "edge": "south",
+   "from": [
+    14,
+    47.5
+   ],
+   "to": [
+    30,
+    47.5
+   ]
+  }
+ ],
+ "sea_stacks": [
+  [
+   8,
+   28
+  ],
+  [
+   10,
+   33
+  ],
+  [
+   7,
+   32
+  ],
+  [
+   12,
+   39
+  ],
+  [
+   6,
+   37
+  ]
+ ]
+}

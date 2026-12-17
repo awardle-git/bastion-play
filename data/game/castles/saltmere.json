@@ -1,0 +1,68 @@
+{
+  "_doc": "Saltmere starting castle (doubled 16 Dec: 100 x 60 m) and sea lanes, in metres on the battle map (x east, z south; 8 m cells; maps padded 4 cells a side to 48 x 48 on 16 Dec, so everything moved +32 m). The King grants it as is: no layout choice. Wall sections, towers and the gate each have HP; posts are where cohorts can stand.",
+  "map": "saltmere",
+  "rect": {
+    "x0": 132,
+    "z0": 90,
+    "x1": 232,
+    "z1": 150
+  },
+  "keep": {
+    "x": 182,
+    "z": 112,
+    "radius": 14,
+    "capture_s": 15
+  },
+  "courtyard": {
+    "x": 182,
+    "z": 132
+  },
+  "gate": { "id": "gate", "label": "Gatehouse", "x": 182, "z": 150, "hp": 500, "out": [0, 1] },
+  "sections": [
+    { "id": "south_w", "label": "South wall, west", "a": [132, 150], "b": [168, 150], "hp": 360, "out": [0, 1] },
+    { "id": "south_e", "label": "South wall, east", "a": [196, 150], "b": [232, 150], "hp": 360, "out": [0, 1] },
+    { "id": "west", "label": "West wall", "a": [132, 90], "b": [132, 150], "hp": 400, "out": [-1, 0] },
+    { "id": "east", "label": "East wall", "a": [232, 90], "b": [232, 150], "hp": 400, "out": [1, 0] },
+    { "id": "north", "label": "North wall", "a": [132, 90], "b": [232, 90], "hp": 400, "out": [0, -1], "assailable": false }
+  ],
+  "towers": [
+    { "id": "tower_sw", "label": "South-west tower", "x": 132, "z": 150, "hp": 600, "gun_platform": true },
+    { "id": "tower_se", "label": "South-east tower", "x": 232, "z": 150, "hp": 600, "gun_platform": true },
+    { "id": "tower_nw", "label": "North-west tower", "x": 132, "z": 90, "hp": 600, "gun_platform": true },
+    { "id": "tower_ne", "label": "North-east tower", "x": 232, "z": 90, "hp": 600, "gun_platform": true }
+  ],
+  "default_guns": [
+    "tower_sw",
+    "tower_se"
+  ],
+  "default_posts": {"archers": ["south_w", "south_e", "west", "east"], "pikemen": ["south_e", "south_w", "west", "east"], "swordsmen": ["reserve"], "gunners": []},
+  "landings": {
+    "west": {
+      "anchor": [150, 315],
+      "beach": [160, 290]
+    },
+    "east": {
+      "anchor": [268, 308],
+      "beach": [260, 278]
+    }
+  },
+  "routes": {
+    "from_west": [
+      [6, 336],
+      [102, 332]
+    ],
+    "from_east": [
+      [378, 370],
+      [302, 332]
+    ],
+    "from_south": [
+      [192, 380],
+      [192, 332]
+    ]
+  },
+  "archer_lines": [
+    [142, 190],
+    [222, 190],
+    [182, 194]
+  ]
+}

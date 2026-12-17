@@ -1,0 +1,70 @@
+{
+  "_doc": "Chalkhead, the second fief (docs/battle-maps.md): a castle on the head of a chalk spur with the sea behind it. Two beaches either side of the spur; the southeast one is close, the west one far, so landings arrive apart and meet on the spur. Same castle plan as Saltmere so the player's habits carry over; the lesson is the long approach and cannon placement. Metres on the battle map (x east, z south; 8 m cells; maps padded 4 cells a side to 48 x 48 on 16 Dec, so everything moved +32 m).",
+  "map": "chalkhead",
+  "rect": {
+    "x0": 210,
+    "z0": 74,
+    "x1": 302,
+    "z1": 134
+  },
+  "keep": {
+    "x": 256,
+    "z": 96,
+    "radius": 14,
+    "capture_s": 15
+  },
+  "courtyard": {
+    "x": 256,
+    "z": 116
+  },
+  "gate": { "id": "gate", "label": "Gatehouse", "x": 256, "z": 134, "hp": 500, "out": [0, 1] },
+  "sections": [
+    { "id": "south_w", "label": "South wall, west", "a": [210, 134], "b": [242, 134], "hp": 360, "out": [0, 1] },
+    { "id": "south_e", "label": "South wall, east", "a": [270, 134], "b": [302, 134], "hp": 360, "out": [0, 1] },
+    { "id": "west", "label": "West wall", "a": [210, 74], "b": [210, 134], "hp": 400, "out": [-1, 0] },
+    { "id": "east", "label": "East wall", "a": [302, 74], "b": [302, 134], "hp": 400, "out": [1, 0] },
+    { "id": "north", "label": "North wall", "a": [210, 74], "b": [302, 74], "hp": 400, "out": [0, -1], "assailable": false }
+  ],
+  "towers": [
+    { "id": "tower_sw", "label": "South-west tower", "x": 210, "z": 134, "hp": 600, "gun_platform": true },
+    { "id": "tower_se", "label": "South-east tower", "x": 302, "z": 134, "hp": 600, "gun_platform": true },
+    { "id": "tower_nw", "label": "North-west tower", "x": 210, "z": 74, "hp": 600, "gun_platform": true },
+    { "id": "tower_ne", "label": "North-east tower", "x": 302, "z": 74, "hp": 600, "gun_platform": true }
+  ],
+  "default_guns": [
+    "tower_sw",
+    "tower_se",
+    "tower_nw",
+    "tower_ne"
+  ],
+  "default_posts": {"archers": ["south_e", "west", "south_w", "east"], "pikemen": ["west", "south_e", "south_w", "east"], "swordsmen": ["reserve"], "gunners": []},
+  "landings": {
+    "west": {
+      "anchor": [112, 322],
+      "beach": [116, 268]
+    },
+    "southeast": {
+      "anchor": [294, 324],
+      "beach": [288, 268]
+    }
+  },
+  "routes": {
+    "from_west": [
+      [4, 232],
+      [60, 324]
+    ],
+    "from_south": [
+      [192, 380],
+      [202, 334]
+    ],
+    "from_east": [
+      [380, 282],
+      [332, 332]
+    ]
+  },
+  "archer_lines": [
+    [228, 164],
+    [252, 166],
+    [292, 164]
+  ]
+}

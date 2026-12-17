@@ -1,0 +1,6 @@
+{
+  "_doc": "Castavaran ships (game bible: Ships). Troops listed by cohort type. Hits kill men aboard in proportion to hull damage. length and beam are the hit box in metres.",
+  "pinnace": { "label": "Pinnace", "hull": 300, "guns": 0, "speed": 4.4, "length": 13, "beam": 4.2, "boats": 1, "bounty_gold": 20, "model": "pinnace" },
+  "caravel": { "label": "Caravel", "hull": 600, "guns": 2, "speed": 3.4, "length": 20, "beam": 6.0, "boats": 2, "bounty_gold": 60, "model": "caravel" },
+  "longboat": { "label": "Longboat", "capacity": 15, "speed": 2.6, "launch_interval_s": 7, "model": "longboat" }
+}

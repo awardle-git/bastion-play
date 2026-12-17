@@ -1,0 +1,7 @@
+{
+  "_doc": "Muster defaults: the 50 men the King grants, split by type; each crewed cannon takes 3 men off the top.",
+  "men": 50,
+  "cannon": 2,
+  "default_split": { "archers": 20, "pikemen": 10, "swordsmen": 14 },
+  "min_per_type": 0
+}

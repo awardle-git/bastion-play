@@ -1,0 +1,122 @@
+{
+ "id": "chalkhead",
+ "name": "Chalkhead",
+ "inspiration": "concept-art/island_large_a.jpg",
+ "campaign": "Second fief. Two beaches either side of one grassy spur: the enemy pincers up the spur.",
+ "cell_size_m": 8,
+ "width": 48,
+ "height": 48,
+ "north": "up",
+ "legend": {
+  "~": "deep water (ships)",
+  "-": "shallows (longboats only)",
+  "b": "beach (landing)",
+  "g": "grass, low ground",
+  "h": "grass, high ground",
+  "C": "cliff (impassable, climbable later with hooks)",
+  "r": "rock outcrop (impassable, blocks shot, gives cover)",
+  "p": "track (passable, the way up between levels)",
+  "S": "castle site (build area)",
+  "j": "jetty",
+  "s": "sea stack (blocks ships)"
+ },
+ "tiles": [
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~C~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~SSSSSSSSSSSSC~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~CCSSSSSSSSSSSShC~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~CCCChhSSSSSSSSSSSShC~~~~~~~~",
+  "~~~~~~~~~~~~~~~~CCCCggggChSSSSSSSSSSSShC~~~~~~~~",
+  "~~~~~~~~~~~~CCCCggggggggChSSSSSSSSSSSShC~~~~~~~~",
+  "~~~~~~~~CCCCggggggggggggChSSSSSSSSSSSShhC~~~~~~~",
+  "~~~~~~~~CgggggggggggggggChSSSSSSSSSSSShhC~~~~~~~",
+  "~~~~~~~~CgggggggggggggggChSSSSSSSSSSSShhC~~~~~~~",
+  "~~~~~~~~CggggggggggggggggChhhpphhpphhhhhhC~~~~~~",
+  "~~~~~~~~CgggggggrggggggggChhpphhhpphhhhhhC~~~~~~",
+  "~~~~~~~~CggggggggrgggggggChhpphhhpphhhhCCC~~~~~~",
+  "~~~~~~~~CggggggggggggggggCCpphhhhpphhhCggC~~~~~~",
+  "~~~~~~~~CgggggggggggggggggppCCChhpphCCgggC~~~~~~",
+  "~~~~~~~~CggggggggggggggggppggggCCppCggggC~~~~~~~",
+  "~~~~~~~~~CggggggggggggggppgggggggppgggggC~~~~~~~",
+  "~~~~~~~~~CgggggggggggggppggggggggppgggggC~~~~~~~",
+  "~~~~~~~~~CggggggggggggppgggggggggppgggggC~~~~~~~",
+  "~~~~~~~~~CgggggggggggppgggggrggggppgggggC~~~~~~~",
+  "~~~~~~~~-CggggggggggppgggggggggggppggggbC~~~~~~~",
+  "~~~~~~~~-bgggggggggppggggggggggggpppbbbbC~~~~~~~",
+  "~~~~~~~~-bbbbbggggppgggrrgggggggggbbbbbb-~~~~~~~",
+  "~~~~~~~~-Cbbbbbbbbbggggggggggggbbbbbbbbb-~~~~~~~",
+  "~~~~~~~~~CbbbbbbbbbggggggggggggbbbbbbbbC-~~~~~~~",
+  "~~~~~~~~~CbbbbbbbbbggggggggggggbbbbbbbbC~~~~~~~~",
+  "~~~~~~~~~-bbbbbbbbbbgggggggggggbbbbbbbb-~~~~~~~~",
+  "~~~~~~~~~--bbbbbbbbbggggggggggggbbbbbbb-~~~~~~~~",
+  "~~~~~~~~~~-bbbbbbbbbggggggggggggbbbbb---~~~~~~~~",
+  "~~~~~~~~~~----bbbbbbggggggggggggbbb---~~~~~~~~~~",
+  "~~~~~~~~~~~~~--CCbbbbggggggggggCb---~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~-CgCbCCCCCCCCCC---~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~C---~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+ ],
+ "castle_site": {
+  "x": 26,
+  "y": 9,
+  "w": 12,
+  "h": 8
+ },
+ "landings": [
+  {
+   "id": "west",
+   "x": 10,
+   "y": 29,
+   "w": 9,
+   "h": 7,
+   "steps_to_castle": 23
+  },
+  {
+   "id": "southeast",
+   "x": 32,
+   "y": 28,
+   "w": 7,
+   "h": 8,
+   "steps_to_castle": 13
+  }
+ ],
+ "ship_spawns": [
+  {
+   "edge": "south",
+   "from": [
+    6,
+    47.5
+   ],
+   "to": [
+    42,
+    47.5
+   ]
+  },
+  {
+   "edge": "west",
+   "from": [
+    0.5,
+    22
+   ],
+   "to": [
+    0.5,
+    43
+   ]
+  }
+ ],
+ "sea_stacks": []
+}

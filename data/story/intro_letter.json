@@ -1,0 +1,11 @@
+{
+  "id": "intro_letter",
+  "from": "The King",
+  "heading": "From His Majesty the King of Albryn",
+  "salutation": "To Our trusty Captain, greeting.",
+  "body": "Forsooth! Thou art granted Our lands in the Duchy of Saltmere. See that thou keepest out yon seafaring rogues, and thou shalt be richly rewarded.",
+  "signoff": "Given under Our hand and seal,",
+  "signature": "The King",
+  "crawl_seconds": 24,
+  "skip_hint": "TAP OR PRESS ANY KEY TO SKIP"
+}
