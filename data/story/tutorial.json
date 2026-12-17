@@ -1,5 +1,5 @@
 {
- "_doc": "Tobias Hale, the old master gunner, coaches the player through wave 1 (the tutorial). Each line shows once, when its trigger first happens; play carries on while he speaks and each line clears after 5 s. Triggers are battle event kinds or phase names.",
+ "_doc": "Tobias Hale, the old master gunner, coaches the player through wave 1 (the tutorial). Each line shows once, when its trigger first happens; play carries on while he speaks and each line clears after 15 s. Triggers are battle event kinds or phase names.",
  "speaker": "Tobias Hale, master gunner",
  "lines": [
   {
