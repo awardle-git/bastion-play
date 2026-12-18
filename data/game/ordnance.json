@@ -1,5 +1,5 @@
 {
-  "_doc": "Guns. flight_time = base + distance / speed. Scatter is a normal spread in metres that grows with distance.",
+  "_doc": "Guns. flight_time = base + distance / speed. Scatter is a normal spread in metres that grows with distance. A tower gun cannot point down more than max_depression_deg, so it cannot hit closer than tower_gun_height_m / tan(max_depression_deg) (Andrew, 18 Dec; ground-level guns would fire direct).",
   "saker": {
     "label": "Saker",
     "crew": 3,
@@ -18,7 +18,9 @@
     "men_radius": 7.0,
     "men_damage": 70,
     "type": "crush",
-    "cost_gold": 150
+    "cost_gold": 150,
+    "max_depression_deg": 25,
+    "tower_gun_height_m": 21
   },
   "ship_gun": {
     "label": "Deck gun",
